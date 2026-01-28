@@ -3,7 +3,6 @@ from PyQt6.QtWidgets import QApplication, QMainWindow, QPushButton, QVBoxLayout,
 from PyQt6.QtGui import QTextCharFormat, QColor, QTextCursor
 import logic
 
-# Создаем свой класс, наследуясь от QMainWindow (или QWidget)
 class MainWindow(QMainWindow):
     dir_path: str
     files_paths: List[str]
@@ -67,7 +66,7 @@ class MainWindow(QMainWindow):
         self.query = self.search_input.text().lower()
 
         self.query_files = logic.get_query_files(self.files_paths, self.query)
-        print(self.query_files)
+        # print(self.query_files)
         for i in range(self.list_widget.count()):
             item = self.list_widget.item(i)
             if i in self.query_files:
