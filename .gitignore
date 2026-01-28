@@ -1,0 +1,4 @@
+*.ui
+*.toml
+.qtcreator
+__pychache__
